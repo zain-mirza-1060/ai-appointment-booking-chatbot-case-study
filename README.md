@@ -2,7 +2,7 @@
 
 > A full-stack, microservice-based chatbot that lets users book appointments through natural-language conversation, backed by a switchable LLM layer.
 
-**Period:** Feb 2026 – Mar 2026 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Feb 2026 – Mar 2026 · **Role:** Full Stack AI Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ The system consists of a web client, a REST backend that owns users and appointm
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built the LangChain conversation service with schema-validated LLM output and a provider-agnostic model layer
+- Built the Express API with JWT auth, validation, rate limiting and error-handling middleware
+- Designed the PostgreSQL schema, migrations and indexes, and set up Docker Compose with unit, integration and end-to-end tests
 
 ## Architecture
 
